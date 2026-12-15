@@ -1,5 +1,2 @@
-SELECT
-  EmployeeId,
-  CONCAT_WS(' ', FirstName,LastName) FullName
-FROM
-  employees; 
+SELECT COUNT(*)
+FROM person p ;
